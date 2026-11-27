@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>The Colors of LA · Color map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="map.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><span class="brandmark" aria-hidden="true"></span>The Colors of LA</a>
+    <a class="contribute" href="https://survey123.arcgis.com/share/06dfef0bd29c408eb2b32c5f2c8d7439"><b aria-hidden="true">+</b> Add my color</a>
+  </header>
+  <main>
+    <h1>Los Angeles in color<span>.</span></h1>
+    <p class="intro">Pick a color to see where people found it around LA.</p>
+    <div class="layout">
+      <section class="atlas" aria-label="Interactive color map">
+        <div class="mapbar"><h2>Color map</h2><button type="button" id="fit">Fit points</button></div>
+        <div id="map" aria-label="Map of shared color observations"></div>
+        <p id="map-warning" hidden></p>
+      </section>
+      <section class="palette" aria-labelledby="palette-title">
+        <h2 id="palette-title">Filter by color</h2>
+        <div id="filters" role="group" aria-label="Choose a color"></div>
+      </section>
+    </div>
+    <section class="collection">
+      <div class="sectionhead"><h2>Field photos</h2><output id="status" aria-live="polite">Loading observations…</output></div>
+      <div id="gallery"></div>
+      <p id="message" role="status"></p>
+      <button id="retry" hidden>Try again</button>
+    </section>
+  </main>
+  <footer>The Colors of LA <a href="https://arcg.is/0WirH2">Survey123 results</a></footer>
+</body>
+</html>
